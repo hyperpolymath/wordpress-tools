@@ -1,6 +1,6 @@
 # All-in-one WP Praxis container
 # Includes all languages and components
-FROM cgr.dev/chainguard/wolfi-base:22.04
+FROM cgr.dev/chainguard/wolfi-base:latest
 
 ENV DEBIAN_FRONTEND=noninteractive
 
