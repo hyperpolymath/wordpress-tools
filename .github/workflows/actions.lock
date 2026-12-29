@@ -19,10 +19,10 @@ workflows:
     '.github/workflows/instant-sync.yml':
         - 'peter-evans/repository-dispatch@v4.0.1'
     '.github/workflows/journal-theme-php-standards.yml':
-        - 'actions/cache@5a3ec84eff668545956fd18022155c47e93e2684'
-        - 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd'
-        - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
-        - 'shivammathur/setup-php@f3e473d116dcccaddc5834248c87452386958240'
+        - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        - 'shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962'
     '.github/workflows/journal-theme-rust-ci.yml':
         - 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd'
         - 'dtolnay/rust-toolchain@6bed0761d98439e5a578e2877258200ad565ba87'
@@ -36,8 +36,8 @@ workflows:
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
     '.github/workflows/plugin-conflict-mapper-php.yml':
-        - 'actions/cache@5a3ec84eff668545956fd18022155c47e93e2684'
-        - 'actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683'
+        - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/project-wharf-rust-ci.yml':
         - 'actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11'
         - 'dtolnay/rust-toolchain@d0592fe69e35bc8f12e3dbaf9ad2694d976cb8e3'
@@ -54,21 +54,11 @@ dependencies:
         commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
-    'actions/cache@5a3ec84eff668545956fd18022155c47e93e2684':
-        ref: 'v4'
-        commit: 'sha1-5a3ec84eff668545956fd18022155c47e93e2684'
-        owner_id: 44036562
-        repo_id: 215566462
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
         commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
-    'actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683':
-        ref: 'v4'
-        commit: 'sha1-11bd71901bbe5b1630ceea73d27597364c9af683'
-        owner_id: 44036562
-        repo_id: 197814629
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -187,9 +177,9 @@ dependencies:
         commit: 'sha1-28959ce8df70de7be546dd1250a005dd32156697'
         owner_id: 18365890
         repo_id: 220359305
-    'shivammathur/setup-php@f3e473d116dcccaddc5834248c87452386958240':
-        ref: 'v2'
-        commit: 'sha1-f3e473d116dcccaddc5834248c87452386958240'
+    'shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962':
+        ref: '2.40.0'
+        commit: 'sha1-eb7c497e18156a6bbabfef1d3a82760b9eda3962'
         owner_id: 1571086
         repo_id: 206578964
     'step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a':
