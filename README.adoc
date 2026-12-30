@@ -11,11 +11,29 @@ WordPress security, plugin management, and theming tools.
 
 == Components
 
-* `secured/` - WordPress security hardening
+* `secured/` - WordPress security hardening (incl. `secured/php-aegis/`)
 * `plugin-conflict-mapper/` - Plugin conflict detection and mapping
 * `praxis/` - WordPress best practices framework
 * `resurrect/` - WordPress recovery and restoration
 * `sinople-theme/` - Custom WordPress theme
+* `journal-theme/` - WordPress theme
+
+== Commands
+
+There is no single root setup/run/test command: this is a collection of
+components, each with its own Justfile. The root Justfile carries
+diagnostics only (`just doctor`, `just tour`, `just help-me`,
+`just assail`). Start per component, for example:
+
+[source,bash]
+----
+cd plugin-conflict-mapper && just check   # lint + test + security (PHP >= 8.2 + Composer)
+cd secured/php-aegis && just test         # PHPUnit (PHP >= 8.1 + Composer; run just install first)
+cd praxis && just --list                  # build-* / test-* / lint-* recipes
+----
+
+See link:QUICKSTART-USER.adoc[QUICKSTART-USER.adoc] and
+link:QUICKSTART-DEV.adoc[QUICKSTART-DEV.adoc].
 
 == License
 
@@ -26,4 +44,4 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 == Architecture
 
-See link:TOPOLOGY.md[TOPOLOGY.md] for a visual architecture map and completion dashboard.
+See link:TOPOLOGY.adoc[TOPOLOGY.adoc] for a visual architecture map and completion dashboard.
